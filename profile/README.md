@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rawrrr.io"><img src="banner.png" alt="rawrrr.io, tiger feedback" width="640"></a>
+  <a href="https://rawrrr.io"><img src="https://github.com/rawrrr-io/.github/raw/main/profile/banner.png" alt="rawrrr.io, tiger feedback" width="640"></a>
 </p>
 
 <h3 align="center">Visitors tap the tiger. Issues land in your GitHub.</h3>
